@@ -1,0 +1,7 @@
+# CI4
+/vendor
+/writable
+.env
+
+# Logs
+*.log
